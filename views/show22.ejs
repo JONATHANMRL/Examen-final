@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>vehiculo22 - Mostrar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><h1>Detalle de Vehículo</h1></header>
+  <div class="container">
+    <p><strong><%= cols.id %>:</strong> <%= v[cols.id] %></p>
+    <p><strong><%= cols.marca %>:</strong> <%= v[cols.marca] %></p>
+    <p><strong><%= cols.modelo %>:</strong> <%= v[cols.modelo] %></p>
+    <p><strong><%= cols.precio %>:</strong> Q <%= Number(v[cols.precio]).toFixed(2) %></p>
+    <p><strong><%= cols.cantidad %>:</strong> <%= v[cols.cantidad] %></p>
+    <a class="btn btn-secondary" href="/">Regresar</a>
+  </div>
+</body>
+</html>
